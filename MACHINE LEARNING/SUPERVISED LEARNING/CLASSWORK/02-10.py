@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_squared_error,mean_absolute_error,r2_score
 from sklearn.linear_model import LinearRegression, Ridge, Lasso, ElasticNet
-
+import matplotlib.pyplot as plt
 
 df=pd.read_csv('MACHINE LEARNING/SUPERVISED LEARNING/CLASSWORK/CAR DETAILS FROM CAR DEKHO.csv')
 
